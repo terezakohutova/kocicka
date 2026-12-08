@@ -1,4 +1,8 @@
+<img src=".github/brand/header.png" alt="Kočička: A desktop cat in a wheelchair who sends you on a break every hour. One Python file, nothing leaves your computer." width="100%">
+
 # Kočička
+
+*The story behind her (EN): [I built a desktop cat that makes me get up once an hour](https://terezakohutova.substack.com/p/i-built-a-desktop-cat-that-makes)*
 
 [![CI](https://github.com/terezakohutova/kocicka/actions/workflows/ci.yml/badge.svg)](https://github.com/terezakohutova/kocicka/actions/workflows/ci.yml)
 
@@ -257,3 +261,7 @@ pomohly překlady hlášek a podpora macOS a Linuxu.
 ---
 
 MIT, viz [LICENSE](LICENSE).
+
+---
+
+<sub>Part of <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
