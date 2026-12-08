@@ -1,4 +1,4 @@
-<img src=".github/brand/header.png" alt="Acc. No. 001 · Kočička: A desktop cat in a wheelchair who sends you on a break every hour. One Python file, nothing leaves your computer." width="100%">
+<img src=".github/brand/header.png" alt="Kočička: A desktop cat in a wheelchair who sends you on a break every hour. One Python file, nothing leaves your computer." width="100%">
 
 # Kočička
 
@@ -262,4 +262,4 @@ MIT, viz [LICENSE](LICENSE).
 
 ---
 
-<sub>Acc. No. 001 in <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
+<sub>Part of <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
