@@ -1,3 +1,5 @@
+<img src=".github/brand/header.png" alt="Acc. No. 001 · Kočička: A desktop cat in a wheelchair who sends you on a break every hour. One Python file, nothing leaves your computer." width="100%">
+
 # Kočička
 
 [![CI](https://github.com/terezakohutova/kocicka/actions/workflows/ci.yml/badge.svg)](https://github.com/terezakohutova/kocicka/actions/workflows/ci.yml)
@@ -257,3 +259,7 @@ pomohly překlady hlášek a podpora macOS a Linuxu.
 ---
 
 MIT, viz [LICENSE](LICENSE).
+
+---
+
+<sub>Acc. No. 001 in <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
