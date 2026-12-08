@@ -2,6 +2,8 @@
 
 # Kočička
 
+*The story behind her (EN): [I built a desktop cat that makes me get up once an hour](https://terezakohutova.substack.com/p/i-built-a-desktop-cat-that-makes)*
+
 [![CI](https://github.com/terezakohutova/kocicka/actions/workflows/ci.yml/badge.svg)](https://github.com/terezakohutova/kocicka/actions/workflows/ci.yml)
 
 A desktop cat in a wheelchair who keeps you company while you work, and makes
